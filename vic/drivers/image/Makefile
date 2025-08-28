@@ -7,6 +7,7 @@
 # -----------------------------------------------------------------------
 # SET ENVIRONMENT-SPECIFIC OPTIONS HERE
 # -----------------------------------------------------------------------
+MPICC = mpicc -fcommon
 
 # VIC DRIVER PATH (include and src are subdirs of this)
 DRIVERPATH = .
